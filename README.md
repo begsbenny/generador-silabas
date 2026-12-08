@@ -1,6 +1,6 @@
 # Generador de Sílabas
 
-Herramienta de escritorio que genera al instante, con el nivel que elijas, secuencias de sílabas para practicar lectura. Texto grande, colores por vocal, sin conexión y sin guardar datos.
+Herramienta de escritorio que genera al instante, con el nivel que elijas, secuencias de sílabas para practicar lectura. Texto grande y colores por vocal.
 
 ## El contexto, la idea y la solución
 
@@ -60,8 +60,6 @@ Si solo quieres usar el programa, sin instalar Python ni la fuente Andika:
 - **Modo coloreado** (activo por defecto): cada sílaba toma el color de su vocal (a azul, e rojo, i naranja, o verde, u morado). Apagado, el texto se muestra en blanco.
 - **Generar:** botón o tecla Enter. Evita repetir la palabra anterior.
 - **Zoom:** rueda del ratón para agrandar o reducir el texto (tamaño inicial 150).
-
-**Privacidad:** el programa funciona sin conexión y no guarda ni envía datos de quienes participan.
 
 ## Detalles de diseño
 
