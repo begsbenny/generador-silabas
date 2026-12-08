@@ -1,12 +1,14 @@
 # Generador de Sílabas
 
-**Herramienta de escritorio que genera, al instante y con la dificultad que elijas, palabras formadas por sílabas al azar para practicar la lectura con personas adultas.** Letras grandes, un color por vocal, sin conexión y sin guardar datos de nadie.
+**Herramienta de escritorio que genera, al instante y con la dificultad que elijas, palabras formadas por sílabas al azar para practicar la lectura.** Letras grandes, un color por vocal, sin conexión y sin guardar datos de nadie.
 
 ## El contexto, la idea y la solución
 
-**El contexto.** Lo desarrollé durante mis prácticas para usarlo en un taller de lectoescritura con personas adultas que tuvieron una escolaridad deficiente o que nunca fueron a la escuela. El taller tenía muchas actividades; esta herramienta cubre solo una de ellas, la de practicar la lectura de sílabas y lograr que todas las personas participaran. No sustituye a las demás actividades ni pretende ser la única forma de trabajar.
+**El contexto.** Lo desarrollé durante mis prácticas, cuando necesité una herramienta para un taller de lectoescritura con personas adultas que habían tenido una escolaridad deficiente o que nunca habían estudiado. Ese es el contexto en el que nació y en el que lo usé, pero el programa no está hecho exclusivamente para ese público: es un generador de sílabas, y cualquiera que quiera practicar la lectura de sílabas con el nivel de dificultad que necesite podría usarlo, también en otros contextos, como el trabajo con niños que están aprendiendo a leer. Eso sí, hasta ahora solo lo he usado en ese taller.
 
-**El problema.** Practicar con la pizarra obliga a pensar un ejemplo, escribirlo, borrarlo y esperar a que alguien lo lea, y eso consumía parte del poco tiempo de cada sesión. Además, el nivel no era el mismo para todas las personas: algunas apenas reconocían las combinaciones más básicas y otras ya leían sílabas más complejas.
+El taller tenía muchas actividades. Esta herramienta cubre solo una de ellas, la de practicar la lectura de sílabas y lograr que todas las personas participaran. No sustituye a las demás actividades ni pretende ser la única forma de trabajar.
+
+**El problema.** Practicar con la pizarra obliga a pensar un ejemplo, escribirlo, borrarlo y esperar a que alguien lo lea, y eso consumía parte del poco tiempo de cada sesión. Además, el nivel no era el mismo para todas las personas que participaban: algunas apenas reconocían las combinaciones más básicas y otras ya leían sílabas más complejas.
 
 **La idea.** Poder pedir, con una sola tecla, una palabra nueva ya ajustada a la persona que participa en ese momento. Para practicar cómo suenan las consonantes al combinarse con cada vocal, la herramienta genera *pseudopalabras*: palabras que casi siempre no existen (por ejemplo, `masoque`), formadas por sílabas al azar.
 
@@ -24,14 +26,27 @@ La participación fue buena: todas las personas intervenían. Creo que parte de 
 
 ## Referencias visuales
 
-![Generador de Sílabas en modo coloreado: una palabra grande en la que cada sílaba tiene el color de su vocal, con los controles de dificultad en la parte superior.](docs/captura.png)
+Las capturas muestran distintos niveles de dificultad y modos. En todas se ven, arriba, los controles: cantidad de sílabas, modos y consonantes.
 
-<details>
-<summary>Ver otra captura</summary>
+![Generador de Sílabas con la palabra «mamemi» en modo coloreado.](docs/silabas-1-coloreado.png)
 
-![Generador de Sílabas con el modo coloreado apagado y con grupos consonánticos seleccionados.](docs/captura-avanzado.png)
+**Modo coloreado.** Una palabra de 3 sílabas con una sola consonante (`m`): cada sílaba toma el color de su vocal (`ma` azul, `me` rojo, `mi` naranja).
 
-</details>
+![Generador de Sílabas con la palabra «mase», de dos sílabas.](docs/silabas-2-dos-silabas.png)
+
+**Nivel inicial.** Palabras de 2 sílabas con consonantes simples (aquí `m` y `s`): `ma` en azul y `se` en rojo. Así se empezaba en el taller, y es el nivel al que se volvía cuando una persona tenía dificultad.
+
+![Generador de Sílabas con la palabra «titutatote», de cinco sílabas.](docs/silabas-3-cinco-silabas.png)
+
+**Modo balanceado con 5 sílabas.** Con una sola consonante (`t`), las cinco sílabas usan las cinco vocales sin repetir ninguna: `ti`, `tu`, `ta`, `to` y `te`.
+
+![Generador de Sílabas con la palabra «guichagueko», con consonantes compuestas.](docs/silabas-4-consonantes-compuestas.png)
+
+**Consonantes compuestas.** Cuatro sílabas con `ch`, `gu` y `k`: `gui`, `cha`, `gue` y `ko`. `gu` solo se combina con `e` o `i`, y cada grupo se colorea junto con su vocal.
+
+![Generador de Sílabas con la palabra «traplique» en blanco, con el modo coloreado apagado.](docs/silabas-5-sin-color.png)
+
+**Modo coloreado apagado.** Sin color, el texto se muestra en blanco. Aquí, tres sílabas con los grupos consonánticos `tr`, `pl` y `qu`: `tra`, `pli` y `que`.
 
 ## Descarga (Windows)
 
@@ -117,7 +132,7 @@ CHANGELOG.md · LICENSE · THIRD_PARTY_NOTICES.md · AGENTS.md
 
 ## Proyecto hermano
 
-Del mismo taller nació el [Generador de Operaciones](https://github.com/begsbenny/generador-operaciones), para la parte de cálculo.
+Nació en el mismo contexto el [Generador de Operaciones](https://github.com/begsbenny/generador-operaciones), para la parte de cálculo.
 
 ## Licencia
 
