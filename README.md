@@ -1,28 +1,22 @@
 # Generador de Sílabas
 
-**Herramienta de escritorio que genera, al instante y con la dificultad que elijas, palabras formadas por sílabas al azar para practicar la lectura.** Letras grandes, un color por vocal, sin conexión y sin guardar datos de nadie.
+Herramienta de escritorio que genera al instante, con el nivel que elijas, secuencias de sílabas para practicar lectura. Texto grande, colores por vocal, sin conexión y sin guardar datos.
 
 ## El contexto, la idea y la solución
 
-**El contexto.** Lo desarrollé durante mis prácticas, cuando necesité una herramienta para un taller de lectoescritura con personas adultas que habían tenido una escolaridad deficiente o que nunca habían estudiado. Ese es el contexto en el que nació y en el que lo usé, pero el programa no está hecho exclusivamente para ese público: es un generador de sílabas, y cualquiera que quiera practicar la lectura de sílabas con el nivel de dificultad que necesite podría usarlo, también en otros contextos, como el trabajo con niños que están aprendiendo a leer. Eso sí, hasta ahora solo lo he usado en ese taller.
+**Contexto.** Surgió durante mis prácticas como una de las actividades prácticas dentro de un taller de lectoescritura con personas adultas cuya trayectoria escolar se vio interrumpida o limitada por trabajo temprano, situaciones familiares o falta de acompañamiento. Aunque puede emplearse en otros espacios o con otras poblaciones, hasta ahora solo se ha usado en ese taller, como una dinámica más entre muchas otras.
 
-El taller tenía muchas actividades. Esta herramienta cubre solo una de ellas, la de practicar la lectura de sílabas y lograr que todas las personas participaran. No sustituye a las demás actividades ni pretende ser la única forma de trabajar.
+**Problema.** Escribir ejemplos en la pizarra, borrar y ajustar cada ejercicio al ritmo de quien participaba consumía tiempo valioso de sesión, y el nivel de lectura variaba mucho entre participantes.
 
-**El problema.** Practicar con la pizarra obliga a pensar un ejemplo, escribirlo, borrarlo y esperar a que alguien lo lea, y eso consumía parte del poco tiempo de cada sesión. Además, el nivel no era el mismo para todas las personas que participaban: algunas apenas reconocían las combinaciones más básicas y otras ya leían sílabas más complejas.
+**Idea.** Pedir con una sola tecla una secuencia nueva adaptada a la persona que participa en el momento, usando combinaciones silábicas (en su mayoría pseudopalabras como `masoque`) para ejercitar cómo suenan las consonantes con cada vocal.
 
-**La idea.** Poder pedir, con una sola tecla, una palabra nueva ya ajustada a la persona que participa en ese momento. Para practicar cómo suenan las consonantes al combinarse con cada vocal, la herramienta genera *pseudopalabras*: palabras que casi siempre no existen (por ejemplo, `masoque`), formadas por sílabas al azar.
+**Solución.** Una aplicación de escritorio de pantalla directa con la secuencia centrada y controles sencillos para variar la cantidad de sílabas y las consonantes al instante, sin borrar ni reescribir nada.
 
-**La solución.** Una aplicación de escritorio con una pantalla muy simple: una palabra grande y centrada, y unos pocos controles para cambiar la dificultad. Elegir cuántas sílabas tiene la palabra y qué consonantes pueden aparecer permite subir o bajar el nivel en segundos, sin borrar ni volver a escribir nada.
-
-> **Estado: versión 1.2.1.** Desarrollada y probada en Windows. Lo que cuento sobre su uso en el taller son observaciones de la práctica, no resultados de un estudio.
+> Estado: versión 1.2.1. Probada en Windows. Lo indicado sobre su uso responde a observaciones de práctica, no a resultados de un estudio.
 
 ## Cómo se usó en el taller
 
-Se avanzaba de menos a más. Se empezaba con palabras de 2 sílabas y consonantes simples. Si la persona avanzaba, se subía a 3 o 4 sílabas y se añadían consonantes compuestas (`ch`, `ll`, `cr`, `tr`…). Si tenía dificultad, se volvía a 2 sílabas con consonantes simples. El nivel se ajustaba según quién fuera a participar.
-
-Se usó siempre el modo coloreado: cada sílaba toma el color de su vocal, como una pista visual para asociar cada vocal con un color y, quizá, hacer la lectura un poco más fácil. El modo balanceado evitaba repetir vocales dentro de una palabra, para que cada ejemplo practicara vocales distintas.
-
-La participación fue buena: todas las personas intervenían. Creo que parte de ese interés se debió a la novedad de usar una herramienta tecnológica, algo distinto de la pizarra de siempre. Es una observación de la práctica, y los colores son una ayuda que decidimos probar, no una técnica con eficacia demostrada.
+Se avanzaba de forma gradual: desde 2 sílabas con consonantes simples hacia más sílabas o grupos consonánticos (`ch`, `ll`, `cr`, `tr`) según el avance de cada participante, volviendo a bases sencillas cuando hacía falta. El modo coloreado se usó como pista visual para asociar cada vocal con un color, y el modo balanceado ayudaba a variar las vocales dentro de una misma palabra. La participación fue activa, favorecida también por el atractivo de probar un recurso distinto a la pizarra habitual.
 
 ## Referencias visuales
 
